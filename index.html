@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog makanan dan minuman Dapur Nusantara. Pilih menu favorit dan pesan melalui WhatsApp.">
+  <title>Dapur Nusantara | Katalog Kuliner</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#beranda" aria-label="Dapur Nusantara beranda"><span class="brand-mark">D</span><span>Dapur<span class="brand-accent">Nusantara.</span></span></a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a><a href="#katalog">Katalog</a><a href="#tentang">Tentang</a>
+      </nav>
+      <a class="nav-cta" href="#katalog">Lihat Menu <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> RASA LOKAL, CERITA ISTIMEWA</span>
+          <h1>Hangat dari dapur,<br><em>istimewa di meja.</em></h1>
+          <p>Temukan pilihan makanan rumahan, camilan, dan minuman favorit dengan cita rasa Nusantara.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#katalog">Jelajahi Menu <span>→</span></a><span class="hero-note">Dibuat dengan rasa, disajikan dengan hati.</span></div>
+          <div class="hero-stats"><div><strong>Menu pilihan</strong><span>Untuk setiap suasana</span></div><div><strong>Pesan mudah</strong><span>Langsung via WhatsApp</span></div></div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&h=1000&q=85" alt="Sajian makanan segar di atas meja" fetchpriority="high">
+          <div class="hero-tag"><span>✳</span><div><strong>Rasa yang bikin rindu</strong><small>Kenikmatan setiap hari</small></div></div>
+          <span class="hero-ring" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="katalog">
+      <div class="container">
+        <div class="section-top"><div><span class="eyebrow">DARI DAPUR KAMI</span><h2>Temukan menu <em>favoritmu.</em></h2><p>Khusus makanan, minuman, dan camilan pilihan. Tidak ada produk di luar kategori kuliner.</p></div><span class="menu-count" id="menu-count">Memuat menu…</span></div>
+        <div class="catalog-toolbar">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Cari makanan atau minuman…" autocomplete="off"><kbd>⌘ K</kbd></label>
+          <div class="filter-list" role="group" aria-label="Filter kategori">
+            <button class="filter-button active" type="button" data-category="all" aria-pressed="true">Semua</button>
+            <button class="filter-button" type="button" data-category="Makanan" aria-pressed="false">Makanan</button>
+            <button class="filter-button" type="button" data-category="Minuman" aria-pressed="false">Minuman</button>
+            <button class="filter-button" type="button" data-category="Camilan" aria-pressed="false">Camilan</button>
+          </div>
+        </div>
+        <div id="product-list" class="product-grid" aria-live="polite" aria-busy="true">
+          <div class="state-card">Sedang menyiapkan menu…</div>
+        </div>
+        <p class="catalog-footnote">Foto dan data pada versi demo dapat diganti dengan data asli UMKM.</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="tentang"><div class="container about-inner"><span class="about-icon">✳</span><div><span class="eyebrow">CERITA DAPUR KAMI</span><h2>Sederhana bahannya,<br><em>berkesan rasanya.</em></h2></div><p>Dapur Nusantara adalah konsep katalog digital UMKM kuliner yang memudahkan pelanggan mengenal menu dan menghubungi penjual untuk melakukan pemesanan.</p></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#beranda"><span class="brand-mark">D</span><span>Dapur<span class="brand-accent">Nusantara.</span></span></a><p>© <span id="current-year">2026</span> Dapur Nusantara. Dibuat dengan sepenuh rasa.</p><a href="#beranda">Kembali ke atas ↑</a></div></footer>
+</body>
+</html>

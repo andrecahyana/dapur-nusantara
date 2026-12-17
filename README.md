@@ -113,3 +113,19 @@ tidak menemukannya lagi.
 DummyJSON Recipes digunakan sebagai sumber data demonstrasi sehingga katalog mengambil resep makanan, bukan produk umum seperti kosmetik atau elektronik. Kategori Makanan/Camilan/Minuman ditentukan secara sederhana dari mealType, nama, dan tag resep. Harga serta stok adalah simulasi, bukan inventaris UMKM sungguhan.
 
 ## Struktur Proyek
+├── index.html
+├── css/
+│ └── style.css
+├── js/
+│ ├── app.js
+│ ├── api.js
+│ └── products.js
+├── screenshots/
+│ ├── 01-homepage.png
+│ ├── 02-filter-makanan.png
+│ ├── 03-filter-minuman.png
+│ ├── 04-filter-camilan.png
+│ ├── 05-whatsapp-pesan.png
+│ ├── 06-stok-habis.png
+│ └── 07-search-chicken.png
+└── README.md
